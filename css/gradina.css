@@ -181,7 +181,7 @@ a:focus-visible { outline: 3px solid var(--aqua-ink); outline-offset: 3px; }
 .quien { display: grid; gap: 2.5rem; align-items: start; }
 @media (min-width: 860px) { .quien { grid-template-columns: 20rem 1fr; gap: 4rem; } }
 .retrato {
-  aspect-ratio: 4 / 5; max-width: 20rem; width: 100%;
+  aspect-ratio: 1 / 1; max-width: 20rem; width: 100%;
   display: grid; place-items: center;
   background: var(--cemento); color: var(--texto-2);
   border-radius: 6px; font-size: .9375rem;
@@ -397,7 +397,7 @@ a:focus-visible { outline: 3px solid var(--aqua-ink); outline-offset: 3px; }
 
 /* ---------- Sitio real: foto en Nosotros, aviso del formulario, aportes ---------- */
 .retrato { margin: 0; overflow: hidden; }
-.retrato img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 82% 30%; }
+.retrato img { display: block; width: 100%; height: 100%; object-fit: contain; object-position: center; }
 .consulta-aviso { margin: .9rem 0 0; font-weight: 600; color: var(--grafito); }
 .consulta-aviso:empty { display: none; }
 .alias code, .alias .btn { box-sizing: border-box; height: 3rem; display: inline-flex; align-items: center; }
