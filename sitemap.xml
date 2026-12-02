@@ -2,17 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://gradina.com.ar/</loc>
-    <lastmod>2026-10-23</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://gradina.com.ar/nosotros.html</loc>
-    <lastmod>2026-10-23</lastmod>
-    <priority>0.8</priority>
+    <loc>https://gradina.com.ar/acompanamiento.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://gradina.com.ar/alfabetizacion.html</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <priority>0.7</priority>
   </url>
 </urlset>
